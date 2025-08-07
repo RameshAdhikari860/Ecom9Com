@@ -30,7 +30,7 @@ router.delete("/deleteProductById/:id", isLoggedIn, isAdmin, deleteProductById);
 
 router.put("/updateProductById/:id", isLoggedIn, isAdmin, updateProductById);
 
-router.post("/gemini", async (req, res) => {
+router.get("/gemini", async (req, res) => {
 
     const product = {
         productName : "Macbook air 3",
